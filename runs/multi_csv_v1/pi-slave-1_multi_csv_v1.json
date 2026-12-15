@@ -1,0 +1,38 @@
+{
+  "node_name": "pi-slave-1",
+  "node_role": "spoofing-brute",
+  "run_tag": "multi_csv_v1",
+  "model_suite": "trees_and_forests",
+  "samples_processed": 637,
+  "class_distribution": {
+    "DNS_SPOOFING": 222,
+    "MITM-ARPSPOOFING": 398,
+    "DICTIONARYBRUTEFORCE": 17
+  },
+  "models": {
+    "HT": {
+      "accuracy": 0.6415,
+      "macro_f1": 0.3529,
+      "avg_inference_latency_us": 10.63,
+      "avg_learning_latency_us": 21.52
+    },
+    "EFDT": {
+      "accuracy": 0.6667,
+      "macro_f1": 0.3932,
+      "avg_inference_latency_us": 40.36,
+      "avg_learning_latency_us": 1096.41
+    },
+    "AMF": {
+      "accuracy": 0.6509,
+      "macro_f1": 0.4157,
+      "avg_inference_latency_us": 56.74,
+      "avg_learning_latency_us": 65.16
+    },
+    "ARF": {
+      "accuracy": 0.6588,
+      "macro_f1": 0.3947,
+      "avg_inference_latency_us": 48.67,
+      "avg_learning_latency_us": 73.13
+    }
+  }
+}

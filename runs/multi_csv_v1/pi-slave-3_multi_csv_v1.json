@@ -1,0 +1,44 @@
+{
+  "node_name": "pi-slave-3",
+  "node_role": "dos-recon",
+  "run_tag": "multi_csv_v1",
+  "model_suite": "trees_and_forests",
+  "samples_processed": 11194,
+  "class_distribution": {
+    "DOS-UDP_FLOOD": 4220,
+    "DOS-TCP_FLOOD": 3356,
+    "VULNERABILITYSCAN": 473,
+    "DOS-SYN_FLOOD": 2642,
+    "RECON-HOSTDISCOVERY": 180,
+    "RECON-PORTSCAN": 116,
+    "RECON-OSSCAN": 101,
+    "DOS-HTTP_FLOOD": 100,
+    "RECON-PINGSWEEP": 6
+  },
+  "models": {
+    "HT": {
+      "accuracy": 0.9047,
+      "macro_f1": 0.5147,
+      "avg_inference_latency_us": 14.83,
+      "avg_learning_latency_us": 18.21
+    },
+    "EFDT": {
+      "accuracy": 0.93,
+      "macro_f1": 0.4658,
+      "avg_inference_latency_us": 36.43,
+      "avg_learning_latency_us": 4676.4
+    },
+    "AMF": {
+      "accuracy": 0.8897,
+      "macro_f1": 0.5479,
+      "avg_inference_latency_us": 71.31,
+      "avg_learning_latency_us": 81.86
+    },
+    "ARF": {
+      "accuracy": 0.9286,
+      "macro_f1": 0.4546,
+      "avg_inference_latency_us": 54.44,
+      "avg_learning_latency_us": 65.54
+    }
+  }
+}

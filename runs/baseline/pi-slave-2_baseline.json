@@ -1,0 +1,41 @@
+{
+  "node_name": "pi-slave-2",
+  "node_role": "ddos-web-mirai",
+  "samples_processed": 11646,
+  "class_distribution": {
+    "DDOS-PSHACK_FLOOD": 1257,
+    "MIRAI-GREIP_FLOOD": 222,
+    "DDOS-ICMP_FLOOD": 2354,
+    "DDOS-TCP_FLOOD": 1509,
+    "DDOS-SYN_FLOOD": 1243,
+    "DDOS-UDP_FLOOD": 1699,
+    "DDOS-SYNONYMOUSIP_FLOOD": 1103,
+    "DDOS-RSTFINFLOOD": 1296,
+    "DDOS-SLOWLORIS": 6,
+    "DDOS-ICMP_FRAGMENTATION": 146,
+    "MIRAI-GREETH_FLOOD": 317,
+    "MIRAI-UDPPLAIN": 306,
+    "DDOS-ACK_FRAGMENTATION": 96,
+    "DDOS-UDP_FRAGMENTATION": 77,
+    "BACKDOOR_MALWARE": 2,
+    "XSS": 2,
+    "DDOS-HTTP_FLOOD": 7,
+    "BROWSERHIJACKING": 2,
+    "SQLINJECTION": 1,
+    "COMMANDINJECTION": 1
+  },
+  "models": {
+    "ARF": {
+      "accuracy": 0.841,
+      "macro_f1": 0.5219,
+      "avg_inference_latency_us": 65.95,
+      "avg_learning_latency_us": 81.27
+    },
+    "SRP": {
+      "accuracy": 0.8604,
+      "macro_f1": 0.5323,
+      "avg_inference_latency_us": 77.02,
+      "avg_learning_latency_us": 261.03
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "node_name": "pi-slave-1",
+  "node_role": "spoofing-brute",
+  "samples_processed": 156,
+  "class_distribution": {
+    "DNS_SPOOFING": 57,
+    "MITM-ARPSPOOFING": 95,
+    "DICTIONARYBRUTEFORCE": 4
+  },
+  "models": {
+    "ARF": {
+      "accuracy": 0.5677,
+      "macro_f1": 0.3554,
+      "avg_inference_latency_us": 62.79,
+      "avg_learning_latency_us": 83.59
+    },
+    "SRP": {
+      "accuracy": 0.5935,
+      "macro_f1": 0.392,
+      "avg_inference_latency_us": 68.01,
+      "avg_learning_latency_us": 176.79
+    }
+  }
+}

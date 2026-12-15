@@ -1,0 +1,30 @@
+{
+  "node_name": "pi-slave-3",
+  "node_role": "dos-recon",
+  "samples_processed": 2824,
+  "class_distribution": {
+    "DOS-UDP_FLOOD": 1028,
+    "DOS-TCP_FLOOD": 867,
+    "VULNERABILITYSCAN": 130,
+    "DOS-SYN_FLOOD": 657,
+    "RECON-HOSTDISCOVERY": 54,
+    "RECON-PORTSCAN": 36,
+    "RECON-OSSCAN": 29,
+    "DOS-HTTP_FLOOD": 20,
+    "RECON-PINGSWEEP": 3
+  },
+  "models": {
+    "ARF": {
+      "accuracy": 0.8739,
+      "macro_f1": 0.4053,
+      "avg_inference_latency_us": 52.34,
+      "avg_learning_latency_us": 71.28
+    },
+    "SRP": {
+      "accuracy": 0.8923,
+      "macro_f1": 0.4337,
+      "avg_inference_latency_us": 57.51,
+      "avg_learning_latency_us": 256.83
+    }
+  }
+}

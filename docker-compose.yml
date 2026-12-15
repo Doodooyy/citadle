@@ -1,0 +1,71 @@
+services:
+  pi-master:
+    build: .
+    container_name: pi-master
+    environment:
+      - NODE_NAME=pi-master
+      - NODE_ROLE=master-triage
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    networks:
+      - citadle-net
+    cpus: 1.5
+    mem_limit: 2g
+    restart: unless-stopped
+
+  pi-slave-1:
+    build: .
+    container_name: pi-slave-1
+    environment:
+      - NODE_NAME=pi-slave-1
+      - NODE_ROLE=spoofing-brute
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    networks:
+      - citadle-net
+    cpus: 1.5
+    mem_limit: 2g
+    restart: unless-stopped
+
+  pi-slave-2:
+    build: .
+    container_name: pi-slave-2
+    environment:
+      - NODE_NAME=pi-slave-2
+      - NODE_ROLE=ddos-web-mirai
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    networks:
+      - citadle-net
+    cpus: 1.5
+    mem_limit: 2g
+    restart: unless-stopped
+
+  pi-slave-3:
+    build: .
+    container_name: pi-slave-3
+    environment:
+      - NODE_NAME=pi-slave-3
+      - NODE_ROLE=dos-recon
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    networks:
+      - citadle-net
+    cpus: 1.5
+    mem_limit: 2g
+    restart: unless-stopped
+  redis:
+    image: redis:7-alpine
+    container_name: redis-broker
+    command: ["redis-server","--maxmemory","384mb","--maxmemory-policy","allkeys-lru"]
+    mem_limit: 512m
+    networks:
+      - citadle-net
+
+networks:
+  citadle-net:
+    driver: bridge
