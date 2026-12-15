@@ -31,26 +31,26 @@
     "HT": {
       "accuracy": 0.8186,
       "macro_f1": 0.4305,
-      "avg_inference_latency_us": 18.01,
-      "avg_learning_latency_us": 20.51
+      "avg_inference_latency_us": 20.27,
+      "avg_learning_latency_us": 21.02
     },
     "EFDT": {
       "accuracy": 0.88,
       "macro_f1": 0.529,
-      "avg_inference_latency_us": 41.13,
-      "avg_learning_latency_us": 9842.08
+      "avg_inference_latency_us": 45.58,
+      "avg_learning_latency_us": 10161.25
     },
     "AMF": {
       "accuracy": 0.8344,
       "macro_f1": 0.5535,
-      "avg_inference_latency_us": 87.91,
-      "avg_learning_latency_us": 89.71
+      "avg_inference_latency_us": 100.63,
+      "avg_learning_latency_us": 100.09
     },
     "ARF": {
       "accuracy": 0.8687,
       "macro_f1": 0.5418,
-      "avg_inference_latency_us": 65.13,
-      "avg_learning_latency_us": 75.41
+      "avg_inference_latency_us": 73.4,
+      "avg_learning_latency_us": 82.69
     }
   }
 }

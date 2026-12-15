@@ -5,6 +5,9 @@ services:
     environment:
       - NODE_NAME=pi-master
       - NODE_ROLE=master-triage
+      - MAX_ROWS_PER_FILE=${MAX_ROWS_PER_FILE:-20000}
+      - MODEL_SUITE=${MODEL_SUITE:-trees_and_forests}
+      - RUN_TAG=${RUN_TAG:-multi_csv_v1}
     volumes:
       - ./data:/app/data
       - ./runs:/app/runs
@@ -20,6 +23,8 @@ services:
     environment:
       - NODE_NAME=pi-slave-1
       - NODE_ROLE=spoofing-brute
+      - MODEL_SUITE=${MODEL_SUITE:-trees_and_forests}
+      - RUN_TAG=${RUN_TAG:-multi_csv_v1}
     volumes:
       - ./data:/app/data
       - ./runs:/app/runs
@@ -35,6 +40,8 @@ services:
     environment:
       - NODE_NAME=pi-slave-2
       - NODE_ROLE=ddos-web-mirai
+      - MODEL_SUITE=${MODEL_SUITE:-trees_and_forests}
+      - RUN_TAG=${RUN_TAG:-multi_csv_v1}
     volumes:
       - ./data:/app/data
       - ./runs:/app/runs
@@ -50,6 +57,8 @@ services:
     environment:
       - NODE_NAME=pi-slave-3
       - NODE_ROLE=dos-recon
+      - MODEL_SUITE=${MODEL_SUITE:-trees_and_forests}
+      - RUN_TAG=${RUN_TAG:-multi_csv_v1}
     volumes:
       - ./data:/app/data
       - ./runs:/app/runs
@@ -58,10 +67,11 @@ services:
     cpus: 1.5
     mem_limit: 2g
     restart: unless-stopped
+
   redis:
     image: redis:7-alpine
     container_name: redis-broker
-    command: ["redis-server","--maxmemory","384mb","--maxmemory-policy","allkeys-lru"]
+    command: ["redis-server", "--maxmemory", "384mb", "--maxmemory-policy", "allkeys-lru"]
     mem_limit: 512m
     networks:
       - citadle-net

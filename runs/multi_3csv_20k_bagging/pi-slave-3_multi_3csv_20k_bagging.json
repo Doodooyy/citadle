@@ -1,0 +1,32 @@
+{
+  "node_name": "pi-slave-3",
+  "node_role": "dos-recon",
+  "run_tag": "multi_3csv_20k_bagging",
+  "model_suite": "bagging",
+  "samples_processed": 11194,
+  "class_distribution": {
+    "DOS-UDP_FLOOD": 4220,
+    "DOS-TCP_FLOOD": 3356,
+    "VULNERABILITYSCAN": 473,
+    "DOS-SYN_FLOOD": 2642,
+    "RECON-HOSTDISCOVERY": 180,
+    "RECON-PORTSCAN": 116,
+    "RECON-OSSCAN": 101,
+    "DOS-HTTP_FLOOD": 100,
+    "RECON-PINGSWEEP": 6
+  },
+  "models": {
+    "lbARF": {
+      "accuracy": 0.9187,
+      "macro_f1": 0.4146,
+      "avg_inference_latency_us": 109.1,
+      "avg_learning_latency_us": 684.26
+    },
+    "lbAMF": {
+      "accuracy": 0.8864,
+      "macro_f1": 0.5366,
+      "avg_inference_latency_us": 129.56,
+      "avg_learning_latency_us": 617.29
+    }
+  }
+}

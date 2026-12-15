@@ -1,0 +1,26 @@
+{
+  "node_name": "pi-slave-1",
+  "node_role": "spoofing-brute",
+  "run_tag": "multi_3csv_20k_bagging",
+  "model_suite": "bagging",
+  "samples_processed": 637,
+  "class_distribution": {
+    "DNS_SPOOFING": 222,
+    "MITM-ARPSPOOFING": 398,
+    "DICTIONARYBRUTEFORCE": 17
+  },
+  "models": {
+    "lbARF": {
+      "accuracy": 0.6714,
+      "macro_f1": 0.4211,
+      "avg_inference_latency_us": 128.22,
+      "avg_learning_latency_us": 729.2
+    },
+    "lbAMF": {
+      "accuracy": 0.6352,
+      "macro_f1": 0.408,
+      "avg_inference_latency_us": 94.48,
+      "avg_learning_latency_us": 444.67
+    }
+  }
+}

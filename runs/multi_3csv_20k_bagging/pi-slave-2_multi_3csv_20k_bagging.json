@@ -1,0 +1,44 @@
+{
+  "node_name": "pi-slave-2",
+  "node_role": "ddos-web-mirai",
+  "run_tag": "multi_3csv_20k_bagging",
+  "model_suite": "bagging",
+  "samples_processed": 46732,
+  "class_distribution": {
+    "DDOS-PSHACK_FLOOD": 5189,
+    "MIRAI-GREIP_FLOOD": 948,
+    "DDOS-ICMP_FLOOD": 9206,
+    "DDOS-TCP_FLOOD": 5852,
+    "DDOS-SYN_FLOOD": 5091,
+    "DDOS-UDP_FLOOD": 6861,
+    "DDOS-SYNONYMOUSIP_FLOOD": 4510,
+    "DDOS-RSTFINFLOOD": 5224,
+    "DDOS-SLOWLORIS": 27,
+    "DDOS-ICMP_FRAGMENTATION": 585,
+    "MIRAI-GREETH_FLOOD": 1338,
+    "MIRAI-UDPPLAIN": 1146,
+    "DDOS-ACK_FRAGMENTATION": 373,
+    "DDOS-UDP_FRAGMENTATION": 324,
+    "BACKDOOR_MALWARE": 4,
+    "XSS": 7,
+    "DDOS-HTTP_FLOOD": 31,
+    "BROWSERHIJACKING": 5,
+    "SQLINJECTION": 5,
+    "COMMANDINJECTION": 4,
+    "UPLOADING_ATTACK": 2
+  },
+  "models": {
+    "lbARF": {
+      "accuracy": 0.7578,
+      "macro_f1": 0.3542,
+      "avg_inference_latency_us": 111.71,
+      "avg_learning_latency_us": 738.19
+    },
+    "lbAMF": {
+      "accuracy": 0.7896,
+      "macro_f1": 0.5017,
+      "avg_inference_latency_us": 163.51,
+      "avg_learning_latency_us": 726.34
+    }
+  }
+}
