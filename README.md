@@ -29,7 +29,7 @@ All slave nodes run leak-free prequential ("test-then-train") evaluation (`predi
 
 ## Quick Start
 
-1. Place preprocessed CICIoT2023 shards (`Merged01.csv`–`Merged03.csv`) in `./data/` (ignored by Git).
+1. Place preprocessed CICIoT2023 shards (`Merged01.csv`–`Merged03.csv`) in `./data/`
 2. Start a benchmark run:
 
 ```bash
